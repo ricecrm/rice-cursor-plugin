@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-4 -4 40 40" role="img" aria-label="Rice CRM">
+  <!-- Variant A: cream rice-bowl mark on full-bleed ink square (best for ChatGPT/Claude, which apply their own rounding). -->
+  <!-- Brand: ink #0E0E0C, cream #F6F4EE. Mark matches ricecrm.ai favicon/wordmark. -->
+  <rect x="-4" y="-4" width="40" height="40" rx="0" fill="#0E0E0C"/>
+  <g fill="#F6F4EE">
+    <path d="M2 19.4h28a14 11.4 0 0 1-28 0z"/>
+    <ellipse cx="6.8" cy="16.0" rx="1.4" ry="2.3" transform="rotate(20 6.8 16.0)"/>
+    <ellipse cx="10.5" cy="16.0" rx="1.4" ry="2.3" transform="rotate(-20 10.5 16.0)"/>
+    <ellipse cx="14.2" cy="16.0" rx="1.4" ry="2.3" transform="rotate(35 14.2 16.0)"/>
+    <ellipse cx="17.9" cy="16.0" rx="1.4" ry="2.3" transform="rotate(50 17.9 16.0)"/>
+    <ellipse cx="21.5" cy="16.0" rx="1.4" ry="2.3" transform="rotate(-35 21.5 16.0)"/>
+    <ellipse cx="25.2" cy="16.0" rx="1.4" ry="2.3" transform="rotate(-35 25.2 16.0)"/>
+    <ellipse cx="8.6" cy="12.7" rx="1.4" ry="2.3" transform="rotate(0 8.6 12.7)"/>
+    <ellipse cx="12.3" cy="12.7" rx="1.4" ry="2.3" transform="rotate(-50 12.3 12.7)"/>
+    <ellipse cx="16.0" cy="12.7" rx="1.4" ry="2.3" transform="rotate(-35 16.0 12.7)"/>
+    <ellipse cx="19.7" cy="12.7" rx="1.4" ry="2.3" transform="rotate(20 19.7 12.7)"/>
+    <ellipse cx="23.4" cy="12.7" rx="1.4" ry="2.3" transform="rotate(-50 23.4 12.7)"/>
+    <ellipse cx="12.3" cy="9.6" rx="1.4" ry="2.3" transform="rotate(-35 12.3 9.6)"/>
+    <ellipse cx="16.0" cy="9.6" rx="1.4" ry="2.3" transform="rotate(-50 16.0 9.6)"/>
+    <ellipse cx="19.7" cy="9.6" rx="1.4" ry="2.3" transform="rotate(-20 19.7 9.6)"/>
+  </g>
+</svg>

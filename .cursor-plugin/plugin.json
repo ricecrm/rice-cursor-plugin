@@ -1,0 +1,21 @@
+{
+  "name": "rice-crm",
+  "description": "Rice CRM for Cursor: the Rice MCP server, a rule and a skill for working your pipeline in plain language.",
+  "version": "0.1.1",
+  "author": {
+    "name": "Rice CRM, LLC",
+    "email": "hello@ricecrm.ai"
+  },
+  "homepage": "https://ricecrm.ai/docs",
+  "license": "MIT",
+  "keywords": [
+    "crm",
+    "sales",
+    "pipeline",
+    "forecast",
+    "salesforce",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/ricecrm/rice-cursor-plugin"
+}
